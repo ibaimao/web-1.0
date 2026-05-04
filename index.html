@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Соня и Валя</title>
+	<link rel="icon" type="image/x-icon" href="icon.png">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+   
+    <section>
+        <img src="bg.png" alt="bg" id="bg">
+        <img src="3.png" alt="third" id="third">
+        <img src="2.png" alt="second" id="second">
+       
+        <div class="main-buttons">
+            <a href="#sonya" class="sonya-btn">Соня</a>
+            <a href="#valya" class="valya-btn">Валя</a>
+        </div>
+       
+        <img src="1.png" alt="first" id="first">
+    </section>
+		
+    <div class="sec">
+		<div style="margin-bottom: 100px;">
+			<img src="map.png" alt="Карта" style="filter: saturate(0.9) ;">
+		</div>
+
+        <!-- Соня -->
+        <div class="paper-container" id="sonya">
+            <div class="notebook-paper">
+				
+                <div class="polaroid-photo photo-left">
+                    <img src="sew.jpg" alt="Фотка швейной машинки">
+                </div>
+				<div class="polaroid-photo photo-middle-right">
+                    <img src="guitar.jpg" alt="Фотка гитары">
+                </div>
+                
+                <div class="handwritten-content">
+                    <p>Привет!!! Меня зовут Соня, и я родилась в городе Тула.</p>
+                    <p>Хочу немного рассказать о своих хобби: одно из моих основных увлечений - это рисование. Я люблю заниматься этим с детства, придумывать дизайн для разных штук и создавать кто-нибудь красивое.</p>
+                    <p>Еще я увлекаюсь шитьем и люблю дарить сделанные своими руками игрушки близким людям.</p>
+                    <p>В свободное время я люблю играть в компьютерные игры и читать книги , в основном в жанре научной фантастики. Особенно мне нравятся произведения Филипа К. Дика.</p>
+                    <p>О, а еще я умею играть на гитаре и моя любимая музыкальная группа это Radiohead.</p>
+                
+				</div>
+				
+            </div>
+        </div>
+
+        <!-- Валя -->
+        <div class="paper-container" id="valya">
+            <div class="notebook-paper">
+                <div class="polaroid-photo photo-right">
+                    <img src="valya.jpg" alt="Фото Вали">
+                </div>
+				<div class="polaroid-photo photo-middle-left">
+                    <img src="beading.jpg" alt="Фото Вали">
+                </div>
+                
+                <div class="handwritten-content">
+                    <p>Привет, меня зовут Валя. Я из города Улан-Удэ, столицы Республики Бурятия. Мои главные увлечения - выпечка и вышивание.</p>
+                    <p>Для меня готовка - это не просто хобби, а способ показать свою любовь и заботу о близких. Я всегда с радостью балую семью домашней выпечкой и стараюсь придумывать для них новые вкусные сюрпризы.</p>
+                    <p>Вышивать мне нравится, потому что это успокаивающее и методичное дело, за которым, кажется, можно провести бесконечное количество времени.</p>
+                    <p>Также мне нравится заниматься скрапбукингом, чтобы в альбомах запечатлеть важные моменты моей жизни. А ещё я с детства люблю читать. Будучи маленькой я обожала серию книг "Коты-Воители", а сейчас часто читаю детективы Агаты Кристи.</p>
+                    <p>Все эти увлечения делают мою жизнь насыщенной и разнообразной, а также помогают расслабиться после тяжелого дня.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let bg = document.getElementById("bg");
+        let third = document.getElementById("third");
+        let first = document.getElementById("first");
+        let second = document.getElementById("second");
+
+        window.addEventListener("scroll", function(){
+            let value = window.scrollY;
+            bg.style.top = value * 0.9 + "px";
+            third.style.top = value * 0.7 + "px";
+            first.style.top = value * 0 + "px";
+            second.style.top = value * 0.5 + "px";
+        })
+    </script>
+</body>
+
+</html>

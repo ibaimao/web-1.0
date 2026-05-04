@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(#6fb9eb, #052212);
+    overflow-x: hidden;
+}
+
+.main-buttons {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 100px;
+    z-index: 9;
+}
+
+.sonya-btn {
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 1.8em;
+    display: inline-block;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+}
+.valya-btn {
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 1.8em;
+    display: inline-block;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.2);
+    color: rgba(33, 98, 38, 0.9);
+    backdrop-filter: blur(5px);
+}
+.sonya-btn {
+    margin-left: -125px;
+}
+
+.sonya-btn:hover {
+    background: rgb(218, 132, 153);
+    color: #ffffff;
+    border: 3px solid white;
+}
+
+.valya-btn {
+    margin-right: -130px;
+}
+
+.valya-btn:hover {
+    background: white;
+    color: #105525;
+    border: 3px solid white;
+}
+
+section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+section::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    background: linear-gradient(to top, #041f10, transparent);
+    z-index: 1000;
+}
+
+section img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    pointer-events: none;
+}
+
+section img#bg {
+    position: absolute;
+}
+
+section img#first {
+    z-index: 10;
+}
+
+.sec {
+    position: relative;
+    padding: 100px;
+    background: linear-gradient(#042011, #1f6d39);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.paper-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.notebook-paper {
+    position: relative;
+    background-color: #fefefe;
+    background-image: 
+        linear-gradient(90deg, transparent 79px, #abced4 79px, #abced4 81px, transparent 81px),
+        linear-gradient(#eee .1em, transparent .1em);
+    background-size: 100% 1.2em;
+    padding: 43px 60px 40px 100px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid #ddd;
+    min-height: 500px;
+}
+
+.polaroid-photo {
+    position: absolute;
+    width: 200px;
+    background: white;
+    padding: 10px 10px 30px 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transform: rotate(-3deg);
+    z-index: 10;
+}
+
+.polaroid-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.photo-left {
+    top: 30px;
+    left: -90px;
+    transform: rotate(-5deg);
+}
+
+.photo-right {
+    top: 30px;
+    right: -80px;
+    transform: rotate(5deg);
+}
+.photo-middle-right {
+    position: absolute;
+    top: 450px; 
+    right: -90px;
+    transform: rotate(6deg);
+
+}
+
+.photo-middle-left {
+    position: absolute;
+    top: 450px; 
+    left: -90px;
+    transform: rotate(-5deg);
+
+}
+
+
+.handwritten-content {
+    font-family: 'Caveat', cursive;
+    font-size: 2.014em;
+    line-height: 1.2em;
+    color: #333;
+}
+
+.handwritten-content p {
+	font-family: 'Caveat', cursive;
+    margin-bottom: 1.2em;
+    text-indent: 1em;
+}
+
